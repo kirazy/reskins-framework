@@ -1,7 +1,8 @@
 ---------------------------------------------------------------------------------------------------
 Version: 0.2.2
 Date: ????
-  Changes:
+  Locale:
+    - Added localizations from Crowdin for the following languages: Catalan, Czech, German, French, Italian, Korean, Brazilian Portuguese, Russian, Swedish, Ukrainian, and Chinese (Traditional).
 ---------------------------------------------------------------------------------------------------
 Version: 0.2.1
 Date: 2026-11-09
